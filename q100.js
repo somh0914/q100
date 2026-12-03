@@ -1,4 +1,4 @@
-const BUILD='빌드 2026.11.27-CP';(function(){var e=document.getElementById('build-tag');if(e)e.textContent=BUILD;})();
+const BUILD='빌드 2026.12.03-CQ';(function(){var e=document.getElementById('build-tag');if(e)e.textContent=BUILD;})();
 /* ============ Q100 DATABASE (MVP 10개 기업) ============ */
 const DB = {
 meta: {
@@ -1268,8 +1268,8 @@ DB.companies.push(
     {t:'수주 → 양산 레버리지', d:'설계 승리가 수년 매출로 연결'}
   ],
   segments:[{n:'데이터센터',p:79},{n:'통신·기업·기타',p:21}],
-  fin:{years:['FY23','FY24','FY25','FY26','FY27E'], rev:[5.9,5.5,5.8,8.2,11.8], op:[-0.16,-0.44,-0.19,1.20,2.4], ni:[-0.16,-0.93,-0.89,2.67,1.5], fcf:[1.2,1.0,1.4,1.4,2.5], eps:[-0.19,-1.08,-1.02,3.07,1.60]},
-  finNote:'회계연도 1월 종료 · FY26 매출 $8.2B (+42%) 확정, 순익엔 일회성 매각이익 포함 · FY27E는 근사치',
+  fin:{years:['FY23','FY24','FY25','FY26','FY27E'], rev:[5.9,5.5,5.8,8.2,12.1], op:[-0.16,-0.44,-0.19,1.20,2.4], ni:[-0.16,-0.93,-0.89,2.67,1.5], fcf:[1.2,1.0,1.4,1.4,2.5], eps:[-0.19,-1.08,-1.02,3.07,1.60]},
+  finNote:'회계연도 1월 종료 · FY26 매출 $8.2B (+42%) 확정, 순익엔 일회성 매각이익 포함 · FY27E 매출은 월가 컨센서스($12.06B), 영업이익·순이익·EPS는 GAAP 근사치 · 2026.11 루멘텀(LITE) 전액 주식 인수 발표(2027년 말 완료 목표)',
   key:{rev:'$11.8B', revG:'+44%', opm:'20%', fcf:'$2.5B', extraK:'데이터센터 비중', extraV:'79%'},
   score:{biz:80, growth:90, profit:70, cash:78, moat:78, fin:82, val:45, total:76},
   moat:[65,85,60,70,62,90,70],
@@ -3279,7 +3279,7 @@ DB.companies.push(
   ],
   segments:[{n:'서비스 수수료',p:85},{n:'차량 판매',p:15}],
   fin:{years:['FY21','FY22','FY23','FY24','FY25','FY26'], rev:[2.7,3.5,3.9,4.2,4.6,4.7], op:[1.1,1.4,1.5,1.6,1.7,1.6], ni:[0.94,1.09,1.24,1.36,1.40,1.48], fcf:[0.8,1.0,1.2,1.0,1.1,1.2], eps:[0.97,1.13,1.28,1.40,1.45,1.55]},
-  finNote:'회계연도 7월 종료 · FY26 확정',
+  finNote:'회계연도 7월 종료 · FY26 확정(일회성 항목 없어 GAAP=조정) · 2026.10.16 ACV 인수 완료(1분기엔 16일치만 반영) · FY27 전망은 발표 후 월가 컨센서스, 회사는 가이던스 미제시',
   key:{rev:'$4.7B', revG:'+1%', opm:'34%', fcf:'$1.2B', extraK:'보관 야드', extraV:'250개+'},
   score:{biz:88, growth:72, profit:90, cash:86, moat:92, fin:97, val:55, total:81},
   moat:[80,85,90,88,70,60,82],
@@ -4061,7 +4061,7 @@ WMT:'FY27 3Q', INTC:'FY26 3Q', CSCO:'FY27 1Q', AMAT:'FY26 4Q', COST:'FY26 4Q',
 LRCX:'FY27 1Q', PLTR:'FY26 3Q', NFLX:'FY26 3Q', PANW:'FY27 1Q', TXN:'FY26 3Q',
 KLAC:'FY27 1Q', LIN:'FY26 3Q', AMGN:'FY26 3Q', CRWD:'FY27 3Q', SNDK:'FY27 1Q',
 STX:'FY27 1Q', PEP:'FY26 3Q', TMUS:'FY26 3Q', ADI:'FY26 4Q', WDC:'FY27 1Q',
-SHOP:'FY26 3Q', QCOM:'FY26 4Q', GILD:'FY26 3Q', MRVL:'FY27 2Q', BKNG:'FY26 3Q',
+SHOP:'FY26 3Q', QCOM:'FY26 4Q', GILD:'FY26 3Q', MRVL:'FY27 3Q', BKNG:'FY26 3Q',
 ASML:'FY26 3Q', ARM:'FY27 2Q', ISRG:'FY26 3Q', APP:'FY26 3Q', FTNT:'FY26 3Q',
 VRTX:'FY26 3Q', SBUX:'FY26 4Q', ADP:'FY27 1Q', ADBE:'FY26 3Q', MELI:'FY26 3Q',
 MAR:'FY26 3Q', CSX:'FY26 3Q', CEG:'FY26 3Q', CDNS:'FY26 3Q', DDOG:'FY26 3Q',
@@ -4074,7 +4074,7 @@ NBIS:'FY26 3Q', AXON:'FY26 3Q', PYPL:'FY26 3Q', ADSK:'FY27 3Q', EXC:'FY26 3Q',
 XEL:'FY26 3Q', FER:'FY26 2Q', IDXX:'FY26 3Q', ODFL:'FY26 3Q', MCHP:'FY27 2Q',
 RKLB:'FY26 3Q', PAYX:'FY27 1Q', TTWO:'FY27 2Q', CRWV:'FY26 3Q', KDP:'FY26 3Q',
 ROP:'FY26 3Q', TRI:'FY26 3Q', WDAY:'FY27 3Q', MSTR:'FY26 3Q', DXCM:'FY26 3Q',
-GEHC:'FY26 3Q', ALNY:'FY26 3Q', MRNA:'FY26 3Q', CPRT:'FY26 4Q',
+GEHC:'FY26 3Q', ALNY:'FY26 3Q', MRNA:'FY26 3Q', CPRT:'FY27 1Q',
 SPCX:'FY26 3Q', HONA:'FY26 3Q'
 };
 DB.companies.forEach(c => { if (LASTQ[c.ticker]) c.lastQ = LASTQ[c.ticker]; });
@@ -4132,7 +4132,7 @@ const QR = {
  NVDA:{q:'FY27 3Q', d:'11월 17일', rev:'$115.8B', revE:'$109.3B', revD:'+5.9%', eps:'$2.68', epsE:'$2.47', epsD:'+8.5%', basis:'조정', verdict:'beat', gq:'FY27 4Q', gRev:'$130.0B±3%', gRevE:'$124.4B', gRevD:'+4.5%', gNote:'매출 가이던스 $130.0B ±3%(추가 1주 포함) · 회사는 EPS 가이던스를 주지 않고 4분기 월가 EPS 예상은 확인하지 못함'},
  CRWD:{q:'FY27 3Q', d:'11월 23일', rev:'$1.58B', revE:'$1.52B', revD:'+3.9%', eps:'$0.34', epsE:'$0.31', epsD:'+9.7%', basis:'조정', verdict:'beat', gq:'FY27 4Q', gRev:'$1.64B', gRevE:'$1.62B', gRevD:'+1.2%', gEps:'$0.36', gEpsE:'$0.36', gEpsD:'+0.0%'},
  SNPS:{q:'FY26 3Q', d:'8월 26일', rev:'$2.48B', revE:'$2.44B', revD:'+1.6%', eps:'$3.91', epsE:'$3.67', epsD:'+6.4%', basis:'조정', verdict:'beat', gq:'FY26 4Q', gRev:'$2.56B', gRevE:'$2.55B', gRevD:'+0.1%', gEps:'$4.13', gEpsE:'$3.99', gEpsD:'+3.5%'},
- MRVL:{q:'FY27 2Q', d:'8월 27일', rev:'$2.74B', revE:'$2.71B', revD:'+1.1%', eps:'$0.94', epsE:'$0.93', epsD:'+1.1%', basis:'조정', verdict:'beat', gq:'FY27 3Q', gRev:'$3.15B', gRevE:'$3.03B', gRevD:'+4.0%', gEps:'$1.10', gEpsE:'$1.08', gEpsD:'+1.9%'},
+ MRVL:{q:'FY27 3Q', d:'12월 1일', rev:'$3.16B', revE:'$3.16B', revD:'+0.0%', eps:'$1.11', epsE:'$1.10', epsD:'+0.9%', basis:'조정', verdict:'beat', gq:'FY27 4Q', gRev:'$3.9B±5%', gRevE:'$3.72B', gRevD:'+4.8%', gEps:'$1.47±0.09', gEpsE:'$1.36', gEpsD:'+8.1%'},
  ADSK:{q:'FY27 3Q', d:'11월 24일', rev:'$2.16B', revE:'$2.13B', revD:'+1.4%', eps:'$3.20', epsE:'$3.07', epsD:'+4.2%', basis:'조정', verdict:'beat', gq:'FY27 4Q', gRev:'$2.22~2.24B', gRevE:'$2.21B', gRevD:'+0.9%', gEps:'$3.21~3.26', gEpsE:'$3.19', gEpsD:'+1.4%'},
  WDAY:{q:'FY27 3Q', d:'11월 24일', rev:'$2.71B', revE:'$2.69B', revD:'+0.7%', eps:'$2.82', epsE:'$2.74', epsD:'+2.9%', basis:'조정', verdict:'beat', gq:'FY27 4Q', gRevE:'$2.77B', gEpsE:'$2.95', gNote:'회사는 구독매출($2.600B)만 가이던스해 총매출과 비교 불가 → 총매출 기준 월가 예상만 표시'}
 };
@@ -4217,7 +4217,7 @@ Object.assign(QR, {
  ODFL:{q:'FY26 3Q', d:'10월 28일', rev:'$1.59B', revE:'$1.56B', revD:'+1.9%', eps:'$1.65', epsE:'$1.61', epsD:'+2.5%', basis:'GAAP', verdict:'beat'},
  FAST:{q:'FY26 3Q', d:'10월 14일', rev:'$2.46B', revE:'$2.44B', revD:'+0.8%', eps:'$0.35', epsE:'$0.34', epsD:'+2.9%', basis:'GAAP', verdict:'beat'},
  PCAR:{q:'FY26 3Q', d:'10월 27일', rev:'$7.94B', revE:'$8.21B', revD:'-3.3%', eps:'$1.61', epsE:'$1.60', epsD:'+0.6%', basis:'GAAP', verdict:'mixed'},
- CPRT:{q:'FY26 4Q', d:'9월 10일', rev:'$1.15B', revE:'$1.14B', revD:'+1%', eps:'$0.35', epsE:'$0.38', epsD:'-8%', basis:'GAAP', verdict:'miss'},
+ CPRT:{q:'FY27 1Q', d:'12월 1일', rev:'$1.21B', revE:'$1.18B', revD:'+2.5%', eps:'$0.37', epsE:'$0.40', epsD:'-7.5%', basis:'조정', verdict:'mixed', gNote:'조정 EPS는 ACV 인수·통합 비용($17.3M) 제외치, GAAP EPS는 $0.35'},
  ROP:{q:'FY26 3Q', d:'10월 22일', rev:'$2.17B', revE:'$2.18B', revD:'-0.3%', eps:'$5.89', epsE:'$5.79', epsD:'+1.7%', basis:'조정', verdict:'mixed', gq:'2026 4Q', gEps:'$5.95~6.00', gEpsE:'$5.92', gEpsD:'+0.9%'},
  AXON:{q:'FY26 3Q', d:'11월 5일', rev:'$908.6M', revE:'$935.6M', revD:'-2.9%', eps:'$1.72', epsE:'$1.89', epsD:'-9.0%', basis:'조정', verdict:'miss', gq:'2026 4Q', gRev:'$1.0B', gRevE:'$1.07B', gRevD:'-6.5%'},
  TRI:{q:'FY26 3Q', d:'11월 3일', rev:'$1.83B', revE:'$1.91B', revD:'-4.2%', eps:'$0.81', epsE:'$0.89', epsD:'-9.0%', basis:'조정', verdict:'miss'},
@@ -4256,7 +4256,7 @@ const GEXP = {
  ODFL:{gq:'FY26 4Q', gRevE:'$1.52B', gEpsE:'$1.45'},
  FAST:{gq:'FY26 4Q', gRevE:'$2.38B', gEpsE:'$0.31'},
  PCAR:{gq:'FY26 4Q', gRevE:'$7.82B', gEpsE:'$1.75'},
- CPRT:{gq:'FY27 1Q', gRevE:'$1.2B', gEpsE:'$0.38'},
+ CPRT:{gq:'FY27 2Q', gRevE:'$1.16B', gEpsE:'$0.38'},
  AXON:{gq:'FY26 3Q', gRevE:'$935M', gEpsE:'$1.70'},
  AEP:{gq:'FY26 4Q', gRevE:'$5.5B', gEpsE:'$1.39'},
  EXC:{gq:'FY26 4Q', gRevE:'$5.93B', gEpsE:'$0.73'}
@@ -4344,6 +4344,7 @@ const NEXTFY = {
  NEXTFY.TTWO={y:'FY27', rev:'$8.08B', revG:'+21%', eps:'$6.87', epsG:'+68%'};
  NEXTFY.AMAT={y:'FY27', rev:'$45.7B', revG:'+32.5%', eps:'$18.28', epsG:'+41.8%'};
  NEXTFY.ADI={y:'FY27', rev:'$18.7B', revG:'+23%', eps:'$16.65', epsG:'+28%'};
+ NEXTFY.CPRT={y:'FY27', rev:'$4.9B', revG:'+4%', eps:'$1.66', epsG:'+7%'};
  NEXTFY.ROST={y:'FY26', rev:'$25.7B', revG:'+13%', eps:'$8.80', epsG:'+33%'};
 DB.companies.forEach(c => { const n = NEXTFY[c.ticker]; if (n) c.nfy = n; });
 
@@ -4380,7 +4381,7 @@ const EPSB = {
  QCOM:{y:'FY26', a:10.54, f:10.02, b:'조정'},
  ADI:{y:'FY26', a:13.05, f:16.65, b:'조정'},
  NXPI:{y:'2025', a:11.81, f:15.11, b:'조정'},
- MRVL:{y:'FY26', a:2.84, f:4.2, b:'조정'},
+ MRVL:{y:'FY26', a:2.84, f:4.21, b:'조정'},
  MCHP:{y:'FY26', a:1.64, f:3.65, b:'조정'},
  MPWR:{y:'2025', a:17.77, f:27.43, b:'조정'},
  TER:{y:'2025', a:3.96, f:9.41, b:'조정'},
@@ -4434,7 +4435,7 @@ const EPSB = {
  ODFL:{y:'2025', a:4.84, f:5.86, b:'GAAP'},
  FAST:{y:'2025', a:1.09, f:1.26, b:'GAAP'},
  PCAR:{y:'2025', a:5.01, f:5.95, b:'조정'},
- CPRT:{y:'FY26', a:1.55, f:null, b:'GAAP'},   // 회사 가이던스 없음 · 연간 컨센서스 미확인 → 전망 미제시
+ CPRT:{y:'FY26', a:1.55, f:1.66, b:'조정'},   // 회사 가이던스 없음 · 연간 컨센서스 미확인 → 전망 미제시
  ROP:{y:'2025', a:20.0, f:22.38, b:'조정'},
  AXON:{y:'2025', a:6.85, f:7.71, b:'조정'},
  CEG:{y:'2025', a:9.39, f:12.65, b:'조정'},
