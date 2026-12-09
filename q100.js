@@ -1,4 +1,4 @@
-const BUILD='빌드 2026.12.03-CQ';(function(){var e=document.getElementById('build-tag');if(e)e.textContent=BUILD;})();
+const BUILD='빌드 2026.12.09-CR';(function(){var e=document.getElementById('build-tag');if(e)e.textContent=BUILD;})();
 /* ============ Q100 DATABASE (MVP 10개 기업) ============ */
 const DB = {
 meta: {
@@ -1831,8 +1831,8 @@ DB.companies.push(
     {t:'AI 설계 자동화', d:'AI가 칩을 설계하는 시대의 툴'}
   ],
   segments:[{n:'설계 자동화 (EDA)',p:65},{n:'설계 IP·시뮬레이션',p:35}],
-  fin:{years:['FY22','FY23','FY24','FY25','FY26E'], rev:[5.1,5.8,6.1,7.6,9.7], op:[1.10,1.36,1.32,1.30,2.2], ni:[0.98,1.23,2.26,1.10,2.1], fcf:[1.7,1.5,1.3,1.6,2.5], eps:[6.29,7.92,14.61,7.00,11.0]},
-  finNote:'회계연도 10월 종료 · FY25부터 Ansys 인수 반영(상각비로 GAAP 이익 왜곡) · FY26E는 회사 가이던스 기준 (3Q 매출 +42%)',
+  fin:{years:['FY22','FY23','FY24','FY25','FY26'], rev:[5.1,5.8,6.1,7.6,9.77], op:[1.10,1.36,1.32,1.30,1.03], ni:[0.98,1.23,2.26,1.10,0.79], fcf:[1.7,1.5,1.3,1.6,3.04], eps:[6.29,7.92,14.61,7.00,4.11]},
+  finNote:'회계연도 10월 종료 · FY25부터 Ansys 인수 반영(상각비로 GAAP 이익 왜곡) · FY26 확정: 매출 $9.77B(+39%), GAAP 영업이익 $1.03B·순이익 $0.79B·EPS $4.11, FCF $3.04B (조정 EPS $15.43) · FY27 전망은 회사 가이던스 중간값(매출 $11.1~11.2B, 조정 EPS $19.04~19.12)',
   key:{rev:'$9.7B', revG:'+28%', opm:'23%', fcf:'$2.5B', extraK:'RPO (수주잔고)', extraV:'$10B+'},
   score:{biz:87, growth:80, profit:84, cash:86, moat:94, fin:80, val:60, total:82},
   moat:[80,96,78,80,78,93,88],
@@ -4066,7 +4066,7 @@ ASML:'FY26 3Q', ARM:'FY27 2Q', ISRG:'FY26 3Q', APP:'FY26 3Q', FTNT:'FY26 3Q',
 VRTX:'FY26 3Q', SBUX:'FY26 4Q', ADP:'FY27 1Q', ADBE:'FY26 3Q', MELI:'FY26 3Q',
 MAR:'FY26 3Q', CSX:'FY26 3Q', CEG:'FY26 3Q', CDNS:'FY26 3Q', DDOG:'FY26 3Q',
 MNST:'FY26 3Q', CMCSA:'FY26 3Q', INTU:'FY27 1Q', DASH:'FY26 3Q', ROST:'FY26 3Q',
-CTAS:'FY27 1Q', MDLZ:'FY26 3Q', REGN:'FY26 3Q', HON:'FY26 3Q', SNPS:'FY26 3Q',
+CTAS:'FY27 1Q', MDLZ:'FY26 3Q', REGN:'FY26 3Q', HON:'FY26 3Q', SNPS:'FY26 4Q',
 ORLY:'FY26 3Q', PCAR:'FY26 3Q', AEP:'FY26 3Q', MPWR:'FY26 3Q', LITE:'FY27 1Q',
 ABNB:'FY26 3Q', PDD:'FY26 3Q', TER:'FY26 3Q', FANG:'FY26 3Q',
 ALAB:'FY26 3Q', FAST:'FY26 3Q', NXPI:'FY26 3Q', BKR:'FY26 3Q', CCEP:'FY26 2Q',
@@ -4131,7 +4131,7 @@ const QR = {
  PANW:{q:'FY27 1Q', d:'11월 18일', rev:'$3.44B', revE:'$3.31B', revD:'+4.1%', eps:'$1.05', epsE:'$0.97', epsD:'+8.2%', basis:'조정', verdict:'beat', gq:'FY27 2Q', gRev:'$3.53~3.55B', gRevE:'$3.42B', gRevD:'+3.5%', gEps:'$1.01~1.03', gEpsE:'$1.01', gEpsD:'+1.0%'},
  NVDA:{q:'FY27 3Q', d:'11월 17일', rev:'$115.8B', revE:'$109.3B', revD:'+5.9%', eps:'$2.68', epsE:'$2.47', epsD:'+8.5%', basis:'조정', verdict:'beat', gq:'FY27 4Q', gRev:'$130.0B±3%', gRevE:'$124.4B', gRevD:'+4.5%', gNote:'매출 가이던스 $130.0B ±3%(추가 1주 포함) · 회사는 EPS 가이던스를 주지 않고 4분기 월가 EPS 예상은 확인하지 못함'},
  CRWD:{q:'FY27 3Q', d:'11월 23일', rev:'$1.58B', revE:'$1.52B', revD:'+3.9%', eps:'$0.34', epsE:'$0.31', epsD:'+9.7%', basis:'조정', verdict:'beat', gq:'FY27 4Q', gRev:'$1.64B', gRevE:'$1.62B', gRevD:'+1.2%', gEps:'$0.36', gEpsE:'$0.36', gEpsD:'+0.0%'},
- SNPS:{q:'FY26 3Q', d:'8월 26일', rev:'$2.48B', revE:'$2.44B', revD:'+1.6%', eps:'$3.91', epsE:'$3.67', epsD:'+6.4%', basis:'조정', verdict:'beat', gq:'FY26 4Q', gRev:'$2.56B', gRevE:'$2.55B', gRevD:'+0.1%', gEps:'$4.13', gEpsE:'$3.99', gEpsD:'+3.5%'},
+ SNPS:{q:'FY26 4Q', d:'12월 8일', rev:'$2.61B', revE:'$2.56B', revD:'+2.0%', eps:'$4.42', epsE:'$4.12', epsD:'+7.3%', basis:'조정', verdict:'beat', gq:'FY27 1Q', gRev:'$2.825~2.875B', gEps:'$5.24~5.30', gNote:'1분기 월가 예상은 구하지 못함(보도는 가이던스가 컨센서스를 크게 웃돌았다고만 함)'},
  MRVL:{q:'FY27 3Q', d:'12월 1일', rev:'$3.16B', revE:'$3.16B', revD:'+0.0%', eps:'$1.11', epsE:'$1.10', epsD:'+0.9%', basis:'조정', verdict:'beat', gq:'FY27 4Q', gRev:'$3.9B±5%', gRevE:'$3.72B', gRevD:'+4.8%', gEps:'$1.47±0.09', gEpsE:'$1.36', gEpsD:'+8.1%'},
  ADSK:{q:'FY27 3Q', d:'11월 24일', rev:'$2.16B', revE:'$2.13B', revD:'+1.4%', eps:'$3.20', epsE:'$3.07', epsD:'+4.2%', basis:'조정', verdict:'beat', gq:'FY27 4Q', gRev:'$2.22~2.24B', gRevE:'$2.21B', gRevD:'+0.9%', gEps:'$3.21~3.26', gEpsE:'$3.19', gEpsD:'+1.4%'},
  WDAY:{q:'FY27 3Q', d:'11월 24일', rev:'$2.71B', revE:'$2.69B', revD:'+0.7%', eps:'$2.82', epsE:'$2.74', epsD:'+2.9%', basis:'조정', verdict:'beat', gq:'FY27 4Q', gRevE:'$2.77B', gEpsE:'$2.95', gNote:'회사는 구독매출($2.600B)만 가이던스해 총매출과 비교 불가 → 총매출 기준 월가 예상만 표시'}
@@ -4344,6 +4344,7 @@ const NEXTFY = {
  NEXTFY.TTWO={y:'FY27', rev:'$8.08B', revG:'+21%', eps:'$6.87', epsG:'+68%'};
  NEXTFY.AMAT={y:'FY27', rev:'$45.7B', revG:'+32.5%', eps:'$18.28', epsG:'+41.8%'};
  NEXTFY.ADI={y:'FY27', rev:'$18.7B', revG:'+23%', eps:'$16.65', epsG:'+28%'};
+ NEXTFY.SNPS={y:'FY27', rev:'$11.15B', revG:'+14%', eps:'$19.08', epsG:'+24%'};
  NEXTFY.CPRT={y:'FY27', rev:'$4.9B', revG:'+4%', eps:'$1.66', epsG:'+7%'};
  NEXTFY.ROST={y:'FY26', rev:'$25.7B', revG:'+13%', eps:'$8.80', epsG:'+33%'};
 DB.companies.forEach(c => { const n = NEXTFY[c.ticker]; if (n) c.nfy = n; });
@@ -4396,7 +4397,7 @@ const EPSB = {
  ALAB:{y:'2025', a:1.84, f:4.03, b:'조정'},
  CRWV:{y:'2025', a:-1.39, f:-3.93, b:'조정'},
  RKLB:{y:'2025', a:-0.18, f:-0.05, b:'조정'},
- SNPS:{y:'FY25', a:12.91, f:15.15, b:'조정'},
+ SNPS:{y:'FY26', a:15.43, f:19.08, b:'조정'},
  INTU:{y:'FY26', a:16.46, f:20.24, b:'GAAP'},
  CRWD:{y:'FY26', a:0.93, f:1.28, b:'조정'},
  FTNT:{y:'2025', a:2.76, f:3.56, b:'조정'},
