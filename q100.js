@@ -1,4 +1,4 @@
-const BUILD='빌드 2026.12.09-CR';(function(){var e=document.getElementById('build-tag');if(e)e.textContent=BUILD;})();
+const BUILD='빌드 2026.12.10-CS';(function(){var e=document.getElementById('build-tag');if(e)e.textContent=BUILD;})();
 /* ============ Q100 DATABASE (MVP 10개 기업) ============ */
 const DB = {
 meta: {
@@ -213,12 +213,12 @@ companies: [
     {t:'배당·재투자', d:'창출한 현금으로 다시 M&A와 주주환원'}
   ],
   segments:[{n:'반도체 솔루션',p:70},{n:'인프라 소프트웨어',p:30}],
-  fin:{ years:['FY21','FY22','FY23','FY24','FY25','FY26E'],
-    rev:[27.5,33.2,35.8,51.6,63.9,105.9], op:[8.5,14.2,16.2,13.5,23.5,48],
-    ni:[6.7,11.5,14.1,5.9,19.0,41], fcf:[13.3,16.3,17.6,19.4,27.0,44],
-    eps:[1.56,2.75,3.42,1.23,4.00,8.5] },
-  finNote:'회계연도 11월 종료 · FY26E는 1~3분기 실적+4분기 회사 가이던스 합산 — AI 반도체 매출만 FY26 약 $58B(전년 $20B). FY24~25는 VMware 인수 상각비 포함(GAAP)',
-  key:{rev:'$105.9B', revG:'+66%', opm:'45%', fcf:'$44B', extraK:'AI 매출', extraV:'$58B(FY26E)'},
+  fin:{ years:['FY22','FY23','FY24','FY25','FY26'],
+    rev:[33.2,35.8,51.6,63.9,106.5], op:[14.2,16.2,13.5,23.5,54.7],
+    ni:[11.5,14.1,5.9,19.0,45.5], fcf:[16.3,17.6,19.4,27.0,45.3],
+    eps:[2.75,3.42,1.23,4.00,9.31] },
+  finNote:'회계연도 11월 초 종료 · FY26 확정: 매출 $106.5B(+67%), GAAP 영업이익 $54.7B·순이익 $45.5B·EPS $9.31, FCF $45.3B (조정 EPS $11.72) · AI 반도체 매출 FY26 $58.2B(전년 $20B) · FY24~25는 VMware 인수 상각비 포함(GAAP) · FY27 전망은 월가 예상(Zacks)',
+  key:{rev:'$105.9B', revG:'+66%', opm:'45%', fcf:'$44B', extraK:'AI 매출', extraV:'$58.2B(FY26)'},
   score:{biz:92, growth:90, profit:91, cash:94, moat:90, fin:78, val:55, total:86},
   moat:[78,92,75,88,70,93,82],
   moatNote:'제품마다 시장 1~2위. 한 번 설계에 들어가면 교체가 어려운 칩과 SW로 전환비용의 해자를 판다.',
@@ -349,11 +349,11 @@ companies: [
     {t:'Firefly AI', d:'생성형 AI를 구독료에 얹어 수익화'}
   ],
   segments:[{n:'디지털 미디어',p:74},{n:'디지털 익스피리언스',p:25},{n:'기타',p:1}],
-  fin:{ years:['FY21','FY22','FY23','FY24','FY25'],
-    rev:[15.8,17.6,19.4,21.5,23.6], op:[5.8,6.1,6.6,6.7,8.2],
-    ni:[4.8,4.8,5.4,5.6,6.9], fcf:[6.9,7.4,6.9,7.8,9.2],
-    eps:[10.02,10.10,11.82,12.36,15.40] },
-  finNote:'회계연도 11월 종료 (FY25 = 2024.12~2025.11, 근사치)',
+  fin:{ years:['FY22','FY23','FY24','FY25','FY26'],
+    rev:[17.6,19.4,21.5,23.8,26.6], op:[6.1,6.6,6.7,8.2,9.43],
+    ni:[4.8,5.4,5.6,6.9,7.29], fcf:[7.4,6.9,7.8,9.2,10.2],
+    eps:[10.10,11.82,12.36,15.40,18.27] },
+  finNote:'회계연도 11월 종료 (FY26 = 2025.12~2026.11) · FY26 확정: 매출 $26.64B(+12%), GAAP 영업이익 $9.43B·순이익 $7.29B·EPS $18.27, FCF 약 $10.2B (조정 EPS $24.52) · FY27 전망은 회사 가이던스 중간값(매출 $27.9~28.1B, 조정 EPS $28.00~28.20) — FY27은 53주 회계연도 · FY24 이전은 근사치',
   key:{rev:'$23.6B', revG:'+10%', opm:'35%', fcf:'$9.2B', extraK:'ARR (연간 반복매출)', extraV:'$18B+'},
   score:{biz:90, growth:74, profit:93, cash:95, moat:88, fin:94, val:82, total:85},
   moat:[92,93,72,85,78,88,90],
@@ -4056,14 +4056,14 @@ DB.meta.weightsQ = '2026.3Q';   // 비중 기준 분기 — 분기 CSV 갱신 �
    실적 업데이트 때마다 해당 기업의 라벨을 함께 갱신할 것. (2026.08.31 동기화) */
 const LASTQ = {
 NVDA:'FY27 3Q', AAPL:'FY26 4Q', GOOGL:'FY26 3Q', MSFT:'FY27 1Q', AMZN:'FY26 3Q',
-MU:'FY26 4Q', AMD:'FY26 3Q', AVGO:'FY26 3Q', META:'FY26 3Q', TSLA:'FY26 3Q',
+MU:'FY26 4Q', AMD:'FY26 3Q', AVGO:'FY26 4Q', META:'FY26 3Q', TSLA:'FY26 3Q',
 WMT:'FY27 3Q', INTC:'FY26 3Q', CSCO:'FY27 1Q', AMAT:'FY26 4Q', COST:'FY26 4Q',
 LRCX:'FY27 1Q', PLTR:'FY26 3Q', NFLX:'FY26 3Q', PANW:'FY27 1Q', TXN:'FY26 3Q',
 KLAC:'FY27 1Q', LIN:'FY26 3Q', AMGN:'FY26 3Q', CRWD:'FY27 3Q', SNDK:'FY27 1Q',
 STX:'FY27 1Q', PEP:'FY26 3Q', TMUS:'FY26 3Q', ADI:'FY26 4Q', WDC:'FY27 1Q',
 SHOP:'FY26 3Q', QCOM:'FY26 4Q', GILD:'FY26 3Q', MRVL:'FY27 3Q', BKNG:'FY26 3Q',
 ASML:'FY26 3Q', ARM:'FY27 2Q', ISRG:'FY26 3Q', APP:'FY26 3Q', FTNT:'FY26 3Q',
-VRTX:'FY26 3Q', SBUX:'FY26 4Q', ADP:'FY27 1Q', ADBE:'FY26 3Q', MELI:'FY26 3Q',
+VRTX:'FY26 3Q', SBUX:'FY26 4Q', ADP:'FY27 1Q', ADBE:'FY26 4Q', MELI:'FY26 3Q',
 MAR:'FY26 3Q', CSX:'FY26 3Q', CEG:'FY26 3Q', CDNS:'FY26 3Q', DDOG:'FY26 3Q',
 MNST:'FY26 3Q', CMCSA:'FY26 3Q', INTU:'FY27 1Q', DASH:'FY26 3Q', ROST:'FY26 3Q',
 CTAS:'FY27 1Q', MDLZ:'FY26 3Q', REGN:'FY26 3Q', HON:'FY26 3Q', SNPS:'FY26 4Q',
@@ -4108,6 +4108,8 @@ const FYEND = {
   ADBE:11, ADI:10   // ADI 분기말은 1·4·7·10월 말(FY 10월 말 종료). 11로 두면 예정일이 한 달씩 밀린다
 };
 DB.companies.forEach(c => { c.fyEnd = FYEND[c.ticker] || 12; });
+/* 발표가 분기말 뒤 한 달을 넘겨 나오는 기업 — 브로드컴은 분기말(1·4·7·10월 말) 약 5주 뒤 발표해 실제 발표 달이 3·6·9·12월이다 */
+const LAGM = {AVGO:1};
 /* 다음 발표 추정 시기 — 반드시 lastQ와 결산월로 계산한다.
    예전엔 결산월→고정 문구 표(NEXTE, 2026.08.31 기준)를 예비값으로 썼는데, 실적을 반영할수록
    낡아서 이미 발표한 기업에 '지난 달'을 예정일로 띄웠다(샌디스크: 10/29 발표 후에도 '10월 말경').
@@ -4116,7 +4118,7 @@ DB.companies.forEach(c => {
   if (c.nextEarn) return;
   const m = String(c.lastQ||'').match(/(\d)Q$/);
   if (!m) return;                      // 근거가 없으면 아무것도 띄우지 않는다 (틀린 날짜보다 낫다)
-  const q = +m[1], nm = ((c.fyEnd + 3*(q+1)) % 12) + 1, cur = new Date().getMonth()+1;
+  const q = +m[1], nm = ((c.fyEnd + 3*(q+1) + (LAGM[c.ticker]||0)) % 12) + 1, cur = new Date().getMonth()+1;
   /* 계산한 달이 이미 지났으면 = 분기마다 실적을 내지 않는 기업(반기 보고 등) → 아무것도 띄우지 않는다.
      CCEP·FER이 그 경우다(반기·연간만 공시해서 '다음 분기' 계산이 맞지 않는다). */
   if (((nm - cur + 12) % 12) > 6) return;
@@ -4147,7 +4149,7 @@ Object.assign(QR, {
  META:{q:'FY26 3Q', d:'10월 21일', rev:'$64.6B', revE:'$63.4B', revD:'+2.0%', eps:'$3.83', epsE:'$5.46', epsD:'-29.9%', basis:'GAAP', verdict:'mixed', gq:'2026 4Q', gRev:'$73.0~76.0B', gRevE:'$73.6B', gRevD:'+1.2%'},
  TSLA:{q:'FY26 3Q', d:'10월 21일', rev:'$28.05B', revE:'$28.17B', revD:'-0.4%', eps:'$0.48', epsE:'$0.45', epsD:'+6.7%', basis:'조정', verdict:'mixed'},
  NFLX:{q:'FY26 3Q', d:'10월 20일', rev:'$12.87B', revE:'$12.87B', revD:'0.0%', eps:'$0.87', epsE:'$0.82', epsD:'+6.1%', basis:'GAAP', verdict:'beat', gq:'2026 4Q', gRev:'$13.44B', gRevE:'$13.51B', gRevD:'-0.5%', gEps:'$0.67', gEpsE:'$0.73', gEpsD:'-8.2%'},
- AVGO:{q:'FY26 3Q', d:'9월 2일', rev:'$29.6B', revE:'$29.3B', revD:'+1.2%', eps:'$3.32', epsE:'$3.21', epsD:'+3.4%', basis:'조정', verdict:'beat', gq:'FY26 4Q', gRev:'$34.8B', gRevE:'$35.0B', gRevD:'-0.7%', gEpsE:'$3.84', gNote:'EPS 가이던스는 미제공(매출·마진 중심) — EPS는 월가 예상만 표시'},
+ AVGO:{q:'FY26 4Q', d:'12월 9일', rev:'$35.4B', revE:'$34.9B', revD:'+1.7%', eps:'$3.91', epsE:'$3.82', epsD:'+2.4%', basis:'조정', verdict:'beat', gq:'FY27 1Q', gRev:'$38.7B', gRevE:'$37.0B', gRevD:'+4.6%', gEpsE:'$4.04', gNote:'EPS 가이던스는 미제공(매출·마진 중심) — EPS는 월가 예상만 표시. 1분기 AI 반도체 매출 가이던스 $26.0B'},
  AMD:{q:'FY26 3Q', d:'11월 3일', rev:'$13.38B', revE:'$13.11B', revD:'+2.1%', eps:'$2.09', epsE:'$1.94', epsD:'+7.7%', basis:'조정', verdict:'beat', gq:'2026 4Q', gRev:'$17.0B', gRevE:'$16.03B', gRevD:'+6.1%', gEpsE:'$2.55'},
  MU:{q:'FY26 4Q', d:'9월 30일', rev:'$54.2B', revE:'$51.1B', revD:'+6.2%', eps:'$33.42', epsE:'$31.61', epsD:'+5.7%', basis:'조정', verdict:'beat', gq:'FY27 1Q', gRev:'$61.5B±1.5B', gEps:'$38.15±1.00', gRevE:'$57.0B', gRevD:'+7.9%', gEpsE:'$35.14', gEpsD:'+8.6%'},
  INTC:{q:'FY26 3Q', d:'10월 29일', rev:'$16.5B', revE:'$16.42B', revD:'+0.6%', eps:'$0.52', epsE:'$0.40', epsD:'+30.0%', basis:'조정', verdict:'beat', gq:'2026 4Q', gRev:'$15.0~16.0B', gRevE:'$17.02B', gRevD:'-8.9%', gEps:'$0.25', gEpsE:'$0.44', gEpsD:'-43.2%'},
@@ -4178,7 +4180,7 @@ Object.assign(QR, {
  CSCO:{q:'FY27 1Q', d:'11월 12일', rev:'$18.5B', revE:'$18.11B', revD:'+2.2%', eps:'$1.40', epsE:'$1.32', epsD:'+6.1%', basis:'조정', verdict:'beat', gq:'FY27 2Q', gRev:'$18.0~18.2B', gEps:'$1.34~1.36'},
  INTU:{q:'FY27 1Q', d:'11월 19일', rev:'$4.35B', revE:'$4.30B', revD:'+1.2%', eps:'$2.91', epsE:'$2.46', epsD:'+18.3%', basis:'조정', verdict:'beat', gq:'FY27 2Q', gRev:'$4.93~4.95B', gEps:'$3.17~3.22', gNote:'2026.8부터 조정 EPS에 주식보상비용 포함(기준 변경). 월가 다음 분기 예상($3.70·$5.15B)은 옛 기준·Mailchimp 포함이라 비교 생략'},
  FTNT:{q:'FY26 3Q', d:'10월 28일', rev:'$2.08B', revE:'$2.1B', revD:'-1.0%', eps:'$0.91', epsE:'$0.85', epsD:'+7.1%', basis:'조정', verdict:'mixed', gq:'2026 4Q', gRev:'$2.155~2.245B', gRevE:'$2.16B', gRevD:'+1.9%', gEps:'$0.93~0.95', gEpsE:'$0.88', gEpsD:'+6.8%', gNote:'3분기 매출 예상치는 발표 전 집계 기준 — 회사 가이던스 중간값($2.055B)은 상회'},
- ADBE:{q:'FY26 3Q', d:'9월 10일', rev:'$6.76B', revE:'$6.69B', revD:'+1.0%', eps:'$6.13', epsE:'$6.07', epsD:'+1.0%', basis:'조정', verdict:'beat', gq:'FY26 4Q', gRev:'$6.80~6.85B', gEps:'$6.30~6.35', gRevE:'$6.85B', gRevD:'-0.4%', gEpsE:'$6.33', gEpsD:'0%'},
+ ADBE:{q:'FY26 4Q', d:'12월 9일', rev:'$6.87B', revE:'$6.84B', revD:'+0.4%', eps:'$6.38', epsE:'$6.32', epsD:'+0.9%', basis:'조정', verdict:'beat', gq:'FY27 1Q', gRev:'$7.30~7.35B', gEps:'$7.30~7.35', gNote:'1분기 월가 예상은 구하지 못함. FY27은 53주라 1분기에 1주가 더 들어가 매출 약 $520M이 추가됨'},
  ADP:{q:'FY27 1Q', d:'10월 28일', rev:'$5.49B', revE:'$5.48B', revD:'+0.2%', eps:'$2.82', epsE:'$2.77', epsD:'+1.8%', basis:'조정', verdict:'beat'},
  PAYX:{q:'FY27 1Q', d:'9월 23일', rev:'$1.63B', revE:'$1.62B', revD:'+0.8%', eps:'$1.34', epsE:'$1.33', epsD:'+0.8%', basis:'조정', verdict:'beat'},
  CTAS:{q:'FY27 1Q', d:'9월 23일', rev:'$3.01B', revE:'$2.98B', revD:'+1.0%', eps:'$1.36', epsE:'$1.35', epsD:'+0.7%', basis:'GAAP', verdict:'beat'},
@@ -4269,7 +4271,7 @@ const NEXTFY = {
  AAPL:{y:'FY27', rev:'$527.3B', revG:'+10.1%', eps:'$9.55', epsG:'+6.3%'},
  AMZN:{y:'2026', rev:'$829.5B', revG:'+15.7%', eps:'$12.69', epsG:'+77.0%'},
  META:{y:'2026', rev:'$254.2B', revG:'+26.5%', eps:'$31.16', epsG:'+5.0%'},
- ADBE:{y:'FY26', rev:'$26.6B', revG:'+12.7%', eps:'$24.48', epsG:'+16.9%'},
+ ADBE:{y:'FY27', rev:'$28.0B', revG:'+5%', eps:'$28.10', epsG:'+15%'},
  CDNS:{y:'2026', rev:'$6.40B', revG:'+21.3%', eps:'$8.40', epsG:'+17.6%'},
  GOOGL:{y:'2026', rev:'$500.1B', revG:'+24.1%', eps:'$20.60', epsG:'+90.5%'},
  TSLA:{y:'2026', rev:'$106.0B', revG:'+11.8%', eps:'$1.77', epsG:'+6.8%'},
@@ -4344,6 +4346,7 @@ const NEXTFY = {
  NEXTFY.TTWO={y:'FY27', rev:'$8.08B', revG:'+21%', eps:'$6.87', epsG:'+68%'};
  NEXTFY.AMAT={y:'FY27', rev:'$45.7B', revG:'+32.5%', eps:'$18.28', epsG:'+41.8%'};
  NEXTFY.ADI={y:'FY27', rev:'$18.7B', revG:'+23%', eps:'$16.65', epsG:'+28%'};
+ NEXTFY.AVGO={y:'FY27', rev:'$173.9B', revG:'+63%', eps:'$18.88', epsG:'+61%'};
  NEXTFY.SNPS={y:'FY27', rev:'$11.15B', revG:'+14%', eps:'$19.08', epsG:'+24%'};
  NEXTFY.CPRT={y:'FY27', rev:'$4.9B', revG:'+4%', eps:'$1.66', epsG:'+7%'};
  NEXTFY.ROST={y:'FY26', rev:'$25.7B', revG:'+13%', eps:'$8.80', epsG:'+33%'};
@@ -4356,10 +4359,10 @@ const EPSB = {
  MSFT:{y:'FY26', a:17.28, f:19.76, b:'조정'},
  AAPL:{y:'FY26', a:8.98, f:9.55, b:'GAAP'},
  AMZN:{y:'2025', a:7.17, f:12.69, b:'GAAP'},
- AVGO:{y:'FY25', a:6.82, f:11.6, b:'조정'},
+ AVGO:{y:'FY26', a:11.72, f:18.88, b:'조정'},
  META:{y:'2025', a:29.68, f:31.16, b:'조정'},
  COST:{y:'FY26', a:20.76, f:null, b:'GAAP'},
- ADBE:{y:'FY25', a:20.94, f:24.48, b:'조정'},
+ ADBE:{y:'FY26', a:24.52, f:28.10, b:'조정'},
  ADSK:{y:'FY26', a:10.43, f:12.73, b:'조정'},
  CDNS:{y:'2025', a:7.14, f:8.40, b:'조정'},
  GOOGL:{y:'2025', a:10.81, f:20.6, b:'GAAP'},
