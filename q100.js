@@ -1,4 +1,4 @@
-const BUILD='빌드 2026.12.10-CS';(function(){var e=document.getElementById('build-tag');if(e)e.textContent=BUILD;})();
+const BUILD='빌드 2026.12.14-CT';(function(){var e=document.getElementById('build-tag');if(e)e.textContent=BUILD;})();
 /* ============ Q100 DATABASE (MVP 10개 기업) ============ */
 const DB = {
 meta: {
@@ -307,7 +307,7 @@ companies: [
     rev:[195.9,227.0,242.3,254.5,275.2,303.2], op:[6.7,7.8,8.1,9.3,10.4,11.7],
     ni:[5.0,5.8,6.3,7.4,8.1,9.2], fcf:[6.9,3.5,6.7,6.6,7.3,9.4],
     eps:[11.27,13.14,14.16,16.56,18.21,20.76] },
-  finNote:'회계연도 8월 종료 (FY26 = 2025.9~2026.8) · FY26 확정',
+  finNote:'회계연도 8월 종료 (FY26 = 2025.9~2026.8) · FY26 확정 · FY27 전망은 월가 예상(Zacks, 일회성 제외 기준) · FY27 1분기 회계 EPS $5.66에는 세금 혜택·관세 환급 $0.73 포함 · 2026년 12월 특별배당 주당 $30',
   key:{rev:'$303.2B', revG:'+10%', opm:'3.9%', fcf:'$9.4B', extraK:'갱신율', extraV:'93%'},
   score:{biz:88, growth:75, profit:68, cash:80, moat:94, fin:95, val:45, total:82},
   moat:[95,80,70,96,65,55,75],
@@ -4057,7 +4057,7 @@ DB.meta.weightsQ = '2026.3Q';   // 비중 기준 분기 — 분기 CSV 갱신 �
 const LASTQ = {
 NVDA:'FY27 3Q', AAPL:'FY26 4Q', GOOGL:'FY26 3Q', MSFT:'FY27 1Q', AMZN:'FY26 3Q',
 MU:'FY26 4Q', AMD:'FY26 3Q', AVGO:'FY26 4Q', META:'FY26 3Q', TSLA:'FY26 3Q',
-WMT:'FY27 3Q', INTC:'FY26 3Q', CSCO:'FY27 1Q', AMAT:'FY26 4Q', COST:'FY26 4Q',
+WMT:'FY27 3Q', INTC:'FY26 3Q', CSCO:'FY27 1Q', AMAT:'FY26 4Q', COST:'FY27 1Q',
 LRCX:'FY27 1Q', PLTR:'FY26 3Q', NFLX:'FY26 3Q', PANW:'FY27 1Q', TXN:'FY26 3Q',
 KLAC:'FY27 1Q', LIN:'FY26 3Q', AMGN:'FY26 3Q', CRWD:'FY27 3Q', SNDK:'FY27 1Q',
 STX:'FY27 1Q', PEP:'FY26 3Q', TMUS:'FY26 3Q', ADI:'FY26 4Q', WDC:'FY27 1Q',
@@ -4189,7 +4189,7 @@ Object.assign(QR, {
  BKNG:{q:'FY26 3Q', d:'11월 3일', rev:'$8.89B', revE:'$9.56B', revD:'-7.0%', eps:'$4.66', epsE:'$4.48', epsD:'+4.0%', basis:'조정', verdict:'mixed', gq:'2026 4Q', gRev:'+0~2% YoY'},
  MAR:{q:'FY26 3Q', d:'11월 2일', rev:'$7.00B', revE:'$6.92B', revD:'+1.2%', eps:'$3.02', epsE:'$2.85', epsD:'+6.0%', basis:'조정', verdict:'beat'},
  MELI:{q:'FY26 3Q', d:'11월 4일', rev:'$10.75B', revE:'$10.64B', revD:'+1.0%', eps:'$8.83', epsE:'$9.27', epsD:'-4.7%', basis:'GAAP', verdict:'mixed'},
- COST:{q:'FY26 4Q', d:'9월 24일', rev:'$95.7B', revE:'$95.0B', revD:'+0.8%', eps:'$6.75', epsE:'$6.54', epsD:'+3.2%', basis:'GAAP', verdict:'beat'},
+ COST:{q:'FY27 1Q', d:'12월 10일', rev:'$75.77B', revE:'$74.92B', revD:'+1.1%', eps:'$4.93', epsE:'$4.92', epsD:'+0.2%', basis:'조정', verdict:'beat', gNote:'회계 EPS $5.66 = 조정 $4.93 + 세금 혜택 $0.47 + 관세 환급 $0.26. 월가 예상(Zacks)이 일회성 제외 기준이라 조정으로 비교'},
  WMT:{q:'FY27 3Q', d:'11월 19일', rev:'$188.8B', revE:'$187.2B', revD:'+0.9%', eps:'$0.65', epsE:'$0.64', epsD:'+1.6%', basis:'조정', verdict:'beat'},
  PEP:{q:'FY26 3Q', d:'10월 8일', rev:'$25.3B', revE:'$25.0B', revD:'+1.3%', eps:'$2.34', epsE:'$2.30', epsD:'+1.7%', basis:'조정', verdict:'beat'},
  KDP:{q:'FY26 3Q', d:'11월 3일', rev:'$7.3B', revE:'$7.4B', revD:'-1.4%', eps:'$0.66', epsE:'$0.63', epsD:'+4.8%', basis:'조정', verdict:'mixed'},
@@ -4239,7 +4239,7 @@ DB.companies.forEach(c => { if (QR[c.ticker] && !c.qr) c.qr = QR[c.ticker]; });
 
 /* 가이던스 미제시 기업의 다음 분기 월가 예상 (2026.09.03 조사 — 각 기업 실적 반영 때마다 갱신) */
 const GEXP = {
- COST:{gq:'FY27 1Q', gRevE:'$73.0B', gEpsE:'$4.82'},
+ COST:{gq:'FY27 2Q', gRevE:'$75.78B', gEpsE:'$5.08'},
  GOOGL:{gq:'FY26 4Q', gRevE:'$142.7B', gEpsE:'$3.34'},
  TMUS:{gq:'FY26 4Q', gRevE:'$25.42B', gEpsE:'$2.77'},
  CMCSA:{gq:'FY26 4Q', gRevE:'$30.3B', gEpsE:'$0.70'},
@@ -4346,6 +4346,7 @@ const NEXTFY = {
  NEXTFY.TTWO={y:'FY27', rev:'$8.08B', revG:'+21%', eps:'$6.87', epsG:'+68%'};
  NEXTFY.AMAT={y:'FY27', rev:'$45.7B', revG:'+32.5%', eps:'$18.28', epsG:'+41.8%'};
  NEXTFY.ADI={y:'FY27', rev:'$18.7B', revG:'+23%', eps:'$16.65', epsG:'+28%'};
+ NEXTFY.COST={y:'FY27', rev:'$329.4B', revG:'+9%', eps:'$22.71', epsG:'+9%'};
  NEXTFY.AVGO={y:'FY27', rev:'$173.9B', revG:'+63%', eps:'$18.88', epsG:'+61%'};
  NEXTFY.SNPS={y:'FY27', rev:'$11.15B', revG:'+14%', eps:'$19.08', epsG:'+24%'};
  NEXTFY.CPRT={y:'FY27', rev:'$4.9B', revG:'+4%', eps:'$1.66', epsG:'+7%'};
@@ -4361,7 +4362,7 @@ const EPSB = {
  AMZN:{y:'2025', a:7.17, f:12.69, b:'GAAP'},
  AVGO:{y:'FY26', a:11.72, f:18.88, b:'조정'},
  META:{y:'2025', a:29.68, f:31.16, b:'조정'},
- COST:{y:'FY26', a:20.76, f:null, b:'GAAP'},
+ COST:{y:'FY26', a:20.76, f:22.71, b:'GAAP'},
  ADBE:{y:'FY26', a:24.52, f:28.10, b:'조정'},
  ADSK:{y:'FY26', a:10.43, f:12.73, b:'조정'},
  CDNS:{y:'2025', a:7.14, f:8.40, b:'조정'},
