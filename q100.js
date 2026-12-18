@@ -1,4 +1,4 @@
-const BUILD='빌드 2026.12.14-CT';(function(){var e=document.getElementById('build-tag');if(e)e.textContent=BUILD;})();
+const BUILD='빌드 2026.12.18-CU';(function(){var e=document.getElementById('build-tag');if(e)e.textContent=BUILD;})();
 /* ============ Q100 DATABASE (MVP 10개 기업) ============ */
 const DB = {
 meta: {
@@ -1024,7 +1024,7 @@ DB.companies.push(
   ],
   segments:[{n:'DRAM·HBM',p:75},{n:'NAND·기타',p:25}],
   fin:{years:['FY21','FY22','FY23','FY24','FY25','FY26'], rev:[27.7,30.8,15.5,25.1,37.4,133.2], op:[6.3,9.7,-5.7,1.3,9.8,99.3], ni:[5.9,8.7,-5.8,0.8,8.5,85.0], fcf:[2.4,3.2,-6.1,0.1,5.0,59.0], eps:[5.14,7.75,-5.34,0.70,7.60,74.33]},
-  finNote:'회계연도 8월 말~9월 초 종료 (FY26 = 2025.8~2026.9, 53주) · FY26 확정',
+  finNote:'회계연도 8월 말~9월 초 종료 (FY26 = 2025.8~2026.9, 53주) · FY26 확정 · FY27 전망은 월가 예상(Zacks, 발표 직후 값) — 회사는 연간 가이던스 미제공',
   key:{rev:'$133.2B', revG:'+256%', opm:'75%', fcf:'$59.0B', extraK:'HBM (고대역폭 메모리)', extraV:'완판 상태'},
   score:{biz:85, growth:93, profit:80, cash:75, moat:82, fin:85, val:60, total:82},
   moat:[70,75,60,92,72,90,75],
@@ -2255,7 +2255,7 @@ DB.companies.push(
   ],
   segments:[{n:'유니폼 대여·시설',p:78},{n:'응급안전·기타',p:22}],
   fin:{years:['FY21','FY22','FY23','FY24','FY25','FY26'], rev:[7.1,8.0,8.8,9.6,10.3,11.3], op:[1.4,1.7,1.9,2.2,2.4,2.6], ni:[1.1,1.2,1.3,1.6,1.8,2.0], fcf:[1.0,1.3,1.4,1.6,1.7,1.9], eps:[2.73,3.07,3.33,3.90,4.40,4.91]},
-  finNote:'회계연도 5월 종료 · 주당 지표는 액면분할 반영',
+  finNote:'회계연도 5월 종료 · 주당 지표는 액면분할 반영 · FY27 전망은 회사 가이던스 중간값(2분기 발표 때 상향: 매출 $12.24~12.30B, 조정 EPS $5.55~5.61 — 유니퍼스트 인수 일회성 비용 제외)',
   key:{rev:'$11.3B', revG:'+9%', opm:'23%', fcf:'$1.7B', extraK:'연속 성장', extraV:'50년+'},
   score:{biz:87, growth:72, profit:86, cash:88, moat:90, fin:94, val:45, total:81},
   moat:[85,85,60,92,65,60,80],
@@ -4056,7 +4056,7 @@ DB.meta.weightsQ = '2026.3Q';   // 비중 기준 분기 — 분기 CSV 갱신 �
    실적 업데이트 때마다 해당 기업의 라벨을 함께 갱신할 것. (2026.08.31 동기화) */
 const LASTQ = {
 NVDA:'FY27 3Q', AAPL:'FY26 4Q', GOOGL:'FY26 3Q', MSFT:'FY27 1Q', AMZN:'FY26 3Q',
-MU:'FY26 4Q', AMD:'FY26 3Q', AVGO:'FY26 4Q', META:'FY26 3Q', TSLA:'FY26 3Q',
+MU:'FY27 1Q', AMD:'FY26 3Q', AVGO:'FY26 4Q', META:'FY26 3Q', TSLA:'FY26 3Q',
 WMT:'FY27 3Q', INTC:'FY26 3Q', CSCO:'FY27 1Q', AMAT:'FY26 4Q', COST:'FY27 1Q',
 LRCX:'FY27 1Q', PLTR:'FY26 3Q', NFLX:'FY26 3Q', PANW:'FY27 1Q', TXN:'FY26 3Q',
 KLAC:'FY27 1Q', LIN:'FY26 3Q', AMGN:'FY26 3Q', CRWD:'FY27 3Q', SNDK:'FY27 1Q',
@@ -4066,7 +4066,7 @@ ASML:'FY26 3Q', ARM:'FY27 2Q', ISRG:'FY26 3Q', APP:'FY26 3Q', FTNT:'FY26 3Q',
 VRTX:'FY26 3Q', SBUX:'FY26 4Q', ADP:'FY27 1Q', ADBE:'FY26 4Q', MELI:'FY26 3Q',
 MAR:'FY26 3Q', CSX:'FY26 3Q', CEG:'FY26 3Q', CDNS:'FY26 3Q', DDOG:'FY26 3Q',
 MNST:'FY26 3Q', CMCSA:'FY26 3Q', INTU:'FY27 1Q', DASH:'FY26 3Q', ROST:'FY26 3Q',
-CTAS:'FY27 1Q', MDLZ:'FY26 3Q', REGN:'FY26 3Q', HON:'FY26 3Q', SNPS:'FY26 4Q',
+CTAS:'FY27 2Q', MDLZ:'FY26 3Q', REGN:'FY26 3Q', HON:'FY26 3Q', SNPS:'FY26 4Q',
 ORLY:'FY26 3Q', PCAR:'FY26 3Q', AEP:'FY26 3Q', MPWR:'FY26 3Q', LITE:'FY27 1Q',
 ABNB:'FY26 3Q', PDD:'FY26 3Q', TER:'FY26 3Q', FANG:'FY26 3Q',
 ALAB:'FY26 3Q', FAST:'FY26 3Q', NXPI:'FY26 3Q', BKR:'FY26 3Q', CCEP:'FY26 2Q',
@@ -4151,7 +4151,7 @@ Object.assign(QR, {
  NFLX:{q:'FY26 3Q', d:'10월 20일', rev:'$12.87B', revE:'$12.87B', revD:'0.0%', eps:'$0.87', epsE:'$0.82', epsD:'+6.1%', basis:'GAAP', verdict:'beat', gq:'2026 4Q', gRev:'$13.44B', gRevE:'$13.51B', gRevD:'-0.5%', gEps:'$0.67', gEpsE:'$0.73', gEpsD:'-8.2%'},
  AVGO:{q:'FY26 4Q', d:'12월 9일', rev:'$35.4B', revE:'$34.9B', revD:'+1.7%', eps:'$3.91', epsE:'$3.82', epsD:'+2.4%', basis:'조정', verdict:'beat', gq:'FY27 1Q', gRev:'$38.7B', gRevE:'$37.0B', gRevD:'+4.6%', gEpsE:'$4.04', gNote:'EPS 가이던스는 미제공(매출·마진 중심) — EPS는 월가 예상만 표시. 1분기 AI 반도체 매출 가이던스 $26.0B'},
  AMD:{q:'FY26 3Q', d:'11월 3일', rev:'$13.38B', revE:'$13.11B', revD:'+2.1%', eps:'$2.09', epsE:'$1.94', epsD:'+7.7%', basis:'조정', verdict:'beat', gq:'2026 4Q', gRev:'$17.0B', gRevE:'$16.03B', gRevD:'+6.1%', gEpsE:'$2.55'},
- MU:{q:'FY26 4Q', d:'9월 30일', rev:'$54.2B', revE:'$51.1B', revD:'+6.2%', eps:'$33.42', epsE:'$31.61', epsD:'+5.7%', basis:'조정', verdict:'beat', gq:'FY27 1Q', gRev:'$61.5B±1.5B', gEps:'$38.15±1.00', gRevE:'$57.0B', gRevD:'+7.9%', gEpsE:'$35.14', gEpsD:'+8.6%'},
+ MU:{q:'FY27 1Q', d:'12월 17일', rev:'$63.61B', revE:'$62.39B', revD:'+2.0%', eps:'$39.93', epsE:'$38.47', epsD:'+3.8%', basis:'조정', verdict:'beat', gq:'FY27 2Q', gRev:'$68.0B±1.5B', gEps:'$43.50±1.00', gRevE:'$67.84B', gRevD:'+0.2%', gEpsE:'$41.98', gEpsD:'+3.6%'},
  INTC:{q:'FY26 3Q', d:'10월 29일', rev:'$16.5B', revE:'$16.42B', revD:'+0.6%', eps:'$0.52', epsE:'$0.40', epsD:'+30.0%', basis:'조정', verdict:'beat', gq:'2026 4Q', gRev:'$15.0~16.0B', gRevE:'$17.02B', gRevD:'-8.9%', gEps:'$0.25', gEpsE:'$0.44', gEpsD:'-43.2%'},
  TXN:{q:'FY26 3Q', d:'10월 21일', rev:'$6.06B', revE:'$5.90B', revD:'+2.7%', eps:'$2.62', epsE:'$2.43', epsD:'+7.8%', basis:'GAAP', verdict:'beat', gq:'2026 4Q', gRev:'$5.80~6.30B', gRevE:'$5.73B', gRevD:'+5.6%', gEps:'$2.45~2.79', gEpsE:'$2.21', gEpsD:'+18.6%'},
  QCOM:{q:'FY26 4Q', d:'11월 4일', rev:'$10.44B', revE:'$10.12B', revD:'+3.2%', eps:'$2.17', epsE:'$2.16', epsD:'+0.5%', basis:'조정', verdict:'beat', gq:'FY27 1Q', gRev:'$10.4~11.2B', gRevE:'$10.65B', gRevD:'+1.4%', gEps:'$2.15~2.35', gEpsE:'$2.37', gEpsD:'-5.1%'},
@@ -4183,7 +4183,7 @@ Object.assign(QR, {
  ADBE:{q:'FY26 4Q', d:'12월 9일', rev:'$6.87B', revE:'$6.84B', revD:'+0.4%', eps:'$6.38', epsE:'$6.32', epsD:'+0.9%', basis:'조정', verdict:'beat', gq:'FY27 1Q', gRev:'$7.30~7.35B', gEps:'$7.30~7.35', gNote:'1분기 월가 예상은 구하지 못함. FY27은 53주라 1분기에 1주가 더 들어가 매출 약 $520M이 추가됨'},
  ADP:{q:'FY27 1Q', d:'10월 28일', rev:'$5.49B', revE:'$5.48B', revD:'+0.2%', eps:'$2.82', epsE:'$2.77', epsD:'+1.8%', basis:'조정', verdict:'beat'},
  PAYX:{q:'FY27 1Q', d:'9월 23일', rev:'$1.63B', revE:'$1.62B', revD:'+0.8%', eps:'$1.34', epsE:'$1.33', epsD:'+0.8%', basis:'조정', verdict:'beat'},
- CTAS:{q:'FY27 1Q', d:'9월 23일', rev:'$3.01B', revE:'$2.98B', revD:'+1.0%', eps:'$1.36', epsE:'$1.35', epsD:'+0.7%', basis:'GAAP', verdict:'beat'},
+ CTAS:{q:'FY27 2Q', d:'12월 17일', rev:'$3.07B', revE:'$3.02B', revD:'+1.5%', eps:'$1.41', epsE:'$1.36', epsD:'+3.7%', basis:'조정', verdict:'beat', gNote:'회계 EPS $1.36 = 조정 $1.41 − 유니퍼스트 인수 관련 일회성 비용 $0.05. 월가 예상(Zacks)이 일회성 제외 기준이라 조정으로 비교. revD는 Zacks 발표 서프라이즈(정확값 $3.066B 기준)'},
  DASH:{q:'FY26 3Q', d:'10월 29일', rev:'$4.62B', revE:'$4.55B', revD:'+1.5%', eps:'$1.06', epsE:'$0.82', epsD:'+29.3%', basis:'GAAP', verdict:'beat'},
  ABNB:{q:'FY26 3Q', d:'11월 5일', rev:'$4.87B', revE:'$4.75B', revD:'+2.5%', eps:'$3.16', epsE:'$2.85', epsD:'+10.9%', basis:'GAAP', verdict:'beat', gq:'2026 4Q', gRev:'$3.22~3.28B'},
  BKNG:{q:'FY26 3Q', d:'11월 3일', rev:'$8.89B', revE:'$9.56B', revD:'-7.0%', eps:'$4.66', epsE:'$4.48', epsD:'+4.0%', basis:'조정', verdict:'mixed', gq:'2026 4Q', gRev:'+0~2% YoY'},
@@ -4302,7 +4302,7 @@ const NEXTFY = {
  DASH:{y:'2026', rev:'$17.8B', revG:'+29.9%', eps:'$5.79', epsG:'+13.7%'},
  ADP:{y:'FY27', rev:'$23.2B', revG:'+6.0%', eps:'$12.34', epsG:'+11.0%'},
  PAYX:{y:'FY27', rev:'$6.9B', revG:'+5.6%', eps:'$5.98', epsG:'+8.5%'},
- CTAS:{y:'FY27', rev:'$12.2B', revG:'+8.4%', eps:'$5.50', epsG:'+11.2%'},
+ CTAS:{y:'FY27', rev:'$12.27B', revG:'+9%', eps:'$5.58', epsG:'+13%'},
  PEP:{y:'2026', rev:'$99.5B', revG:'+6%', eps:'$8.38', epsG:'+3.0%'},
  MDLZ:{y:'2026', rev:'$40.1B', revG:'+4.1%', eps:'$3.05', epsG:'+4.4%'},
  MNST:{y:'2026', rev:'$9.7B', revG:'+17.2%', eps:'$1.15', epsG:'+16.1%'},
@@ -4346,6 +4346,7 @@ const NEXTFY = {
  NEXTFY.TTWO={y:'FY27', rev:'$8.08B', revG:'+21%', eps:'$6.87', epsG:'+68%'};
  NEXTFY.AMAT={y:'FY27', rev:'$45.7B', revG:'+32.5%', eps:'$18.28', epsG:'+41.8%'};
  NEXTFY.ADI={y:'FY27', rev:'$18.7B', revG:'+23%', eps:'$16.65', epsG:'+28%'};
+ NEXTFY.MU={y:'FY27', rev:'$279.3B', revG:'+110%', eps:'$174.68', epsG:'+131%'};
  NEXTFY.COST={y:'FY27', rev:'$329.4B', revG:'+9%', eps:'$22.71', epsG:'+9%'};
  NEXTFY.AVGO={y:'FY27', rev:'$173.9B', revG:'+63%', eps:'$18.88', epsG:'+61%'};
  NEXTFY.SNPS={y:'FY27', rev:'$11.15B', revG:'+14%', eps:'$19.08', epsG:'+24%'};
@@ -4379,7 +4380,7 @@ const EPSB = {
  SHOP:{y:'2025', a:1.43, f:1.91, b:'조정'},
  MELI:{y:'2025', a:39.4, f:39.07, b:'GAAP'},
  PDD:{y:'2025', a:9.19, f:null, b:'GAAP'},
- MU:{y:'FY26', a:75.52, f:null, b:'조정'},
+ MU:{y:'FY26', a:75.52, f:174.68, b:'조정'},
  AMD:{y:'2025', a:4.17, f:7.55, b:'조정'},
  ARM:{y:'FY26', a:1.77, f:2.23, b:'조정'},
  TXN:{y:'2025', a:5.59, f:8.49, b:'조정'},
@@ -4411,7 +4412,7 @@ const EPSB = {
  DASH:{y:'2025', a:5.1, f:5.79, b:'조정'},
  ADP:{y:'FY26', a:11.12, f:12.34, b:'GAAP'},
  PAYX:{y:'FY26', a:5.51, f:5.98, b:'조정'},
- CTAS:{y:'FY26', a:4.94, f:5.50, b:'조정'},
+ CTAS:{y:'FY26', a:4.94, f:5.58, b:'조정'},
  PEP:{y:'2025', a:8.14, f:8.38, b:'조정'},
  MDLZ:{y:'2025', a:2.92, f:3.05, b:'조정'},
  MNST:{y:'2025', a:1.0, f:1.15, b:'조정'},
